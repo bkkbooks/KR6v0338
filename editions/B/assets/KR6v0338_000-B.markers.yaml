@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR6v0338/B/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6v0338_B_000-0283a, ed: B, 'n': 0283a, source_xml_id: B09.0039.0283a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a01, ed: B, 'n': 0283a01}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a02, ed: B, 'n': 0283a02}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a03, ed: B, 'n': 0283a03}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a04, ed: B, 'n': 0283a04}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a05, ed: B, 'n': 0283a05}
+  - {type: line-break, offset: 0, content: '', id: KR6v0338_B_000-0283a06, ed: B, 'n': 0283a06}
+  - {type: xml-element, offset: 0, content: '', id: pB09p0283a0601, name: p, role: open, attrs: {'xml:id': pB09p0283a0601, style: 'margin-left:10em;text-indent:1em'}}
+  - {type: line-break, offset: 2, content: '', id: KR6v0338_B_000-0283a07, ed: B, 'n': 0283a07}
+  - {type: xml-element, offset: 2, content: '', id: KR6v0338_B_000-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 7, content: '', id: KR6v0338_B_000-bkkxmlele2, name: note, role: close, attrs: {place: inline}}
+  - {type: line-break, offset: 7, content: '', id: KR6v0338_B_000-0283a08, ed: B, 'n': 0283a08}
+  - {type: xml-element, offset: 12, content: '', id: pB09p0283a0601_end, name: p, role: close, attrs: {'xml:id': pB09p0283a0601, style: 'margin-left:10em;text-indent:1em'}}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0283a09, ed: B, 'n': 0283a09}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0283a10, ed: B, 'n': 0283a10}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0283a11, ed: B, 'n': 0283a11}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0283a12, ed: B, 'n': 0283a12}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0283a13, ed: B, 'n': 0283a13}
+  - {type: page-break, offset: 12, content: '', id: KR6v0338_B_000-0285a, ed: B, 'n': 0285a, source_xml_id: B09.0039.0285a}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0285a01, ed: B, 'n': 0285a01}
+  - {type: line-break, offset: 12, content: '', id: KR6v0338_B_000-0285a02, ed: B, 'n': 0285a02}
+  body: []
+  back: []
+hash: sha256:14bedffc626444199964357b4b0b7ce9eb886bef79be7d5a554aeda45bfac223

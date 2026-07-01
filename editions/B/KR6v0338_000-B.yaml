@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0338/b/v1/juan/0
+seq: 0
+front:
+  text: 廻向本院故教授聶耦庚先生
+  hash: sha256:5775bcced325513e1e64bb4a4fe8e5d1f21020cb54e6f0d794ca5d8dac66c9cb
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀所緣釋論會譯
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B09/B09n0039.xml
+    old_id: B09n0039
+hash: sha256:58a11ab1c06b0e8144a90a09e5a3299330fafe548b533a28bac0510210ac8e05
