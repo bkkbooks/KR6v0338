@@ -18,11 +18,11 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0338_000.yaml, hash: 'sha256:d014538019edba54cac75d781c3eb21e2792d37bb7e7366da87d0f89962f143a'}
-  - {seq: 1, filename: KR6v0338_001.yaml, hash: 'sha256:66b12eba60d5b80c949f3c857a10c785b98719e93f5c1050653def715b26cb08'}
+  - {seq: 0, filename: KR6v0338_000.yaml, hash: 'sha256:58a11ab1c06b0e8144a90a09e5a3299330fafe548b533a28bac0510210ac8e05'}
+  - {seq: 1, filename: KR6v0338_001.yaml, hash: 'sha256:775a0a679668b49f4446127ae0d9f0f6e6d76c960942402963d664880e262788'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0338_000.markers.yaml, hash: 'sha256:86ea7f703e2816f30ed6a716d211ee70f6c9375edee9153930cc280f81e7eb42'}
-  - {seq: 1, role: markers, filename: assets/KR6v0338_001.markers.yaml, hash: 'sha256:19a5564e4b71a7c5b61128be00a8208cf6ab4822ab3c4841956408aac8fd3406'}
+  - {seq: 0, role: markers, filename: assets/KR6v0338_000.markers.yaml, hash: 'sha256:4455ab33ca029078cdc3fd491faebce2953dabbf2143e6bfd79cc06b5d05d06e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0338_001.markers.yaml, hash: 'sha256:9959911d21210576024de0824a8667e82c6f71f97c184bb4ce96eeaa93c45e35'}
 table_of_contents:
 - ref:
     seq: 1
@@ -64,7 +64,4 @@ table_of_contents:
   label: 附論奘譯本之特徵
   type: mulu
   level: 1
-hash: sha256:6f97a834468ba9c237d8f11d6ea817c03ddf8da0bdcd328c7c96a9ca11b9fe4e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4dabd4eb8fa791883c92247464dcfe19b9e52422a3d94115f0dc52711d74567d
