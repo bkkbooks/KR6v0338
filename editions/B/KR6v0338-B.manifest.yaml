@@ -19,10 +19,10 @@ metadata:
     short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0338_000-B.yaml, hash: 'sha256:58a11ab1c06b0e8144a90a09e5a3299330fafe548b533a28bac0510210ac8e05'}
+  - {seq: 0, filename: KR6v0338_000-B.yaml, hash: 'sha256:dd7984a03d440a9a5293552fbeca59d518e89459ba2ca9be89cd7b4cd86f27aa'}
   - {seq: 1, filename: KR6v0338_001-B.yaml, hash: 'sha256:775a0a679668b49f4446127ae0d9f0f6e6d76c960942402963d664880e262788'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0338_000-B.markers.yaml, hash: 'sha256:14bedffc626444199964357b4b0b7ce9eb886bef79be7d5a554aeda45bfac223'}
+  - {seq: 0, role: markers, filename: assets/KR6v0338_000-B.markers.yaml, hash: 'sha256:4ee2f642b42a336c36e98b0972a497e220f9bc797f8247be0f4073eebd9d3ab0'}
   - {seq: 1, role: markers, filename: assets/KR6v0338_001-B.markers.yaml, hash: 'sha256:883b39bd0dbc092bb2069fb8edd625edd5962ff6eea91499f5111c6e12a1fdd4'}
 table_of_contents:
 - ref:
@@ -65,4 +65,4 @@ table_of_contents:
   label: 附論奘譯本之特徵
   type: mulu
   level: 1
-hash: sha256:c3c65cdeed3d2fdd87df597be9a7705292b0b2dfa2f2a2deb8e4525133182872
+hash: sha256:ff2cd7c15dae4f7b4d6cbd06e5fdb99fb06993c94e5ff84809a97e02ec4f9518

@@ -18,10 +18,10 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0338_000.yaml, hash: 'sha256:d014538019edba54cac75d781c3eb21e2792d37bb7e7366da87d0f89962f143a'}
+  - {seq: 0, filename: KR6v0338_000.yaml, hash: 'sha256:c5c3bf731f54d74df26fc00409080cdc0fc665a9cddfbb1fdaa62e3643994fae'}
   - {seq: 1, filename: KR6v0338_001.yaml, hash: 'sha256:e90e125df4c9bcd5d0fe0fbcf5ce64345221bf072681d52595838e25931f08d6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0338_000.markers.yaml, hash: 'sha256:88e9ee2e09d8b002f5614ce3d00cf6052ee780c73c0eea634eb5ac203c030854'}
+  - {seq: 0, role: markers, filename: assets/KR6v0338_000.markers.yaml, hash: 'sha256:f9b5f458ae91299f21e4dbbb0dca6550041e984614da0f90f6582c6746b0e8da'}
   - {seq: 1, role: markers, filename: assets/KR6v0338_001.markers.yaml, hash: 'sha256:acdf06478e0f6084a40149dbc408aeab85a5f8a22200155d1dd7382b9474c743'}
 table_of_contents:
 - ref:
@@ -64,7 +64,7 @@ table_of_contents:
   label: 附論奘譯本之特徵
   type: mulu
   level: 1
-hash: sha256:a3c8e7a240432f9a6d6ba0417a102aa6c2828943425800f89fbec119ca17f17c
+hash: sha256:24d87d611ff9bb5b11a02b0e65397583a44516cc9528cd773156d18828859883
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
